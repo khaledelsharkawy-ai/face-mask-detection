@@ -14,7 +14,7 @@ The goal of this project is to train a deep learning model capable of classifyin
 
 ## 📁 Project Structure
 
-- `Untitled-1.ipynb`: Jupyter Notebook containing the full code:
+- `face_mask_detection.ipynb`: Jupyter Notebook containing the full code:
   - Data preprocessing and augmentation
   - CNN model building and training
   - Accuracy and loss visualization
